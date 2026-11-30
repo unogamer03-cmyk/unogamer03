@@ -1,12 +1,13 @@
 Blender 4.0.2
 Fra:1 Mem:11.74M (Peak 11.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | floor
 Fra:1 Mem:11.74M (Peak 11.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | invoice
-Fra:1 Mem:11.74M (Peak 11.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | env
-Fra:1 Mem:11.74M (Peak 11.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cardB
-Fra:1 Mem:11.74M (Peak 11.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cardF2
-Fra:1 Mem:11.75M (Peak 11.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cardF1
-Fra:1 Mem:11.75M (Peak 11.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cardF_t
-Fra:1 Mem:11.75M (Peak 11.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pen
+Fra:1 Mem:11.74M (Peak 11.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | penc
+Fra:1 Mem:11.75M (Peak 11.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | env
+Fra:1 Mem:11.76M (Peak 11.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pen
+Fra:1 Mem:11.77M (Peak 11.77M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cardF0
+Fra:1 Mem:11.79M (Peak 11.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cardF1
+Fra:1 Mem:11.79M (Peak 11.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cardF2
+Fra:1 Mem:11.79M (Peak 11.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | cardF3
 Fra:1 Mem:11.79M (Peak 11.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
 Fra:1 Mem:10.70M (Peak 11.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
 Fra:1 Mem:10.70M (Peak 11.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
@@ -35,8 +36,8 @@ Fra:1 Mem:10.85M (Peak 11.79M) | Time:00:00.00 | Mem:0.11M, Peak:0.11M | Scene, 
 Fra:1 Mem:10.85M (Peak 11.79M) | Time:00:00.00 | Mem:0.11M, Peak:0.11M | Scene, ViewLayer | Updating Images
 Fra:1 Mem:10.85M (Peak 11.79M) | Time:00:00.00 | Mem:0.11M, Peak:0.11M | Scene, ViewLayer | Updating Images | Loading card_front_mask.png
 Fra:1 Mem:10.85M (Peak 11.79M) | Time:00:00.00 | Mem:0.11M, Peak:0.11M | Scene, ViewLayer | Updating Images | Loading card_front.png
-Fra:1 Mem:15.80M (Peak 15.80M) | Time:00:00.00 | Mem:0.11M, Peak:0.11M | Scene, ViewLayer | Updating Images | Loading invoice.png
-Fra:1 Mem:32.40M (Peak 32.40M) | Time:00:00.01 | Mem:2.58M, Peak:2.58M | Scene, ViewLayer | Updating Images | Loading card_back.png
+Fra:1 Mem:13.33M (Peak 13.33M) | Time:00:00.00 | Mem:0.11M, Peak:0.11M | Scene, ViewLayer | Updating Images | Loading invoice.png
+Fra:1 Mem:32.40M (Peak 32.40M) | Time:00:00.00 | Mem:2.58M, Peak:2.58M | Scene, ViewLayer | Updating Images | Loading card_back.png
 Fra:1 Mem:34.88M (Peak 34.88M) | Time:00:00.01 | Mem:5.06M, Peak:5.06M | Scene, ViewLayer | Updating Images | Loading envelope.png
 Fra:1 Mem:40.78M (Peak 40.78M) | Time:00:00.02 | Mem:30.03M, Peak:30.03M | Scene, ViewLayer | Updating Camera Volume
 Fra:1 Mem:40.78M (Peak 40.78M) | Time:00:00.02 | Mem:30.03M, Peak:30.03M | Scene, ViewLayer | Updating Lookup Tables
@@ -49,7 +50,18 @@ Fra:1 Mem:41.79M (Peak 41.79M) | Time:00:00.02 | Mem:31.03M, Peak:31.11M | Scene
 Fra:1 Mem:41.79M (Peak 41.79M) | Time:00:00.02 | Mem:31.12M, Peak:31.12M | Scene, ViewLayer | Updating Baking
 Fra:1 Mem:41.79M (Peak 41.79M) | Time:00:00.02 | Mem:31.12M, Peak:31.12M | Scene, ViewLayer | Updating Device | Writing constant memory
 Fra:1 Mem:41.79M (Peak 41.79M) | Time:00:00.02 | Mem:31.12M, Peak:31.12M | Scene, ViewLayer | Sample 0/160
-Fra:1 Mem:112.99M (Peak 112.99M) | Time:00:01.31 | Remaining:03:25.87 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 1/160
-Fra:1 Mem:112.99M (Peak 112.99M) | Time:00:20.92 | Remaining:02:55.77 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 17/160
-Fra:1 Mem:112.99M (Peak 112.99M) | Time:00:58.94 | Remaining:02:13.47 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 49/160
-Fra:1 Mem:112.99M (Peak 112.99M) | Time:01:16.32 | Remaining:01:54.45 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 64/160
+Fra:1 Mem:112.99M (Peak 112.99M) | Time:00:01.22 | Remaining:03:10.88 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 1/160
+Fra:1 Mem:112.99M (Peak 112.99M) | Time:00:38.79 | Remaining:02:29.23 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 33/160
+Fra:1 Mem:112.99M (Peak 112.99M) | Time:01:15.33 | Remaining:01:52.96 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 64/160
+Fra:1 Mem:112.99M (Peak 112.99M) | Time:01:20.43 | Remaining:01:20.40 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 80/160
+Fra:1 Mem:112.99M (Peak 112.99M) | Time:01:24.07 | Remaining:00:56.03 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 96/160
+Fra:1 Mem:112.99M (Peak 112.99M) | Time:01:27.10 | Remaining:00:37.31 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 112/160
+Fra:1 Mem:112.99M (Peak 112.99M) | Time:01:29.64 | Remaining:00:22.40 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 128/160
+Fra:1 Mem:112.99M (Peak 112.99M) | Time:01:31.79 | Remaining:00:10.19 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 144/160
+Fra:1 Mem:144.64M (Peak 207.92M) | Time:01:33.65 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Sample 160/160
+Fra:1 Mem:144.64M (Peak 207.92M) | Time:01:33.65 | Mem:102.32M, Peak:102.32M | Scene, ViewLayer | Finished
+Saved: '/home/user/unogamer03/brand/renders/stationery.png'
+Time: 01:34.22 (Saving: 00:00.55)
+
+
+Blender quit
