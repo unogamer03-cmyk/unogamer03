@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
+<style>
+.board{background:linear-gradient(180deg,#EEE8F7 0%,#E2D8F1 62%,#CFC2E6 62.2%,#DDD3EE 100%);color:#0B0812}
+.board .hdr,.board .ftr{color:#0B0812}
+.spot{position:absolute;left:20%;top:-20%;width:1200px;height:900px;background:radial-gradient(circle,rgba(255,255,255,.9),transparent 60%)}
+.sh{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(40,20,70,.45),transparent);filter:blur(8px)}
+.o{position:absolute}
+.mug .body{position:absolute;border-radius:0 0 26px 26px;overflow:hidden}
+.mug .rim{position:absolute;border-radius:50%}
+.mug .handle{position:absolute;border-radius:0 60px 60px 0;border-style:solid;border-left:none}
+.cyl{background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.12) 30%,rgba(255,255,255,.0) 45%,rgba(0,0,0,.4))}
+.lbl{position:absolute;font-size:10px;letter-spacing:.3em;font-weight:800;color:#4B2391;opacity:.7}
+</style></head><body>
+<div class="board light" data-num="12" data-title="Apparel, Mugs & Office" data-ar="الملابس والأكواب والأدوات المكتبية" data-kicker="Section 12 · Merchandise" data-arsub="المنتجات الترويجية" data-sub="Embroidery · Ceramic · Laser-etch">
+<div class="spot"></div>
+<!-- T-shirt black -->
+<div class="sh" style="left:90px;top:840px;width:520px;height:50px"></div>
+<svg class="o" style="left:100px;top:180px" width="500" height="660" viewBox="0 0 500 660">
+  <defs><linearGradient id="ts" x1="0" x2="1"><stop offset="0" stop-color="#1a1426"/><stop offset=".45" stop-color="#2a2238"/><stop offset="1" stop-color="#0e0a15"/></linearGradient>
+  <linearGradient id="fold" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient></defs>
+  <path d="M170 20 Q250 70 330 20 L470 90 L430 230 L380 210 L385 640 Q250 655 115 640 L120 210 L70 230 L30 90 Z" fill="url(#ts)"/>
+  <path d="M170 20 Q250 70 330 20 Q250 95 170 20Z" fill="#05030a"/>
+  <path d="M120 210 L125 640 Q250 655 385 640 L380 210" fill="url(#fold)" opacity=".5"/>
+  <path d="M200 300 Q230 420 210 600 M320 280 Q300 450 330 620" stroke="#000" stroke-opacity=".25" stroke-width="10" fill="none" filter="blur(4px)"/>
+  <image href="../../assets/symbol.png" x="290" y="150" width="62" height="52"/>
+  <image href="../../assets/logo-reversed.png" x="300" y="0" width="0" height="0"/>
+</svg>
+<!-- Hoodie-ish back print: large symbol on violet tee -->
+<div class="sh" style="left:520px;top:850px;width:420px;height:44px"></div>
+<svg class="o" style="left:560px;top:300px" width="360" height="560" viewBox="0 0 500 660">
+  <defs><linearGradient id="tv" x1="0" x2="1"><stop offset="0" stop-color="#5b2fa0"/><stop offset=".45" stop-color="#8A5BCD"/><stop offset="1" stop-color="#3e1d7a"/></linearGradient></defs>
+  <path d="M170 20 Q250 70 330 20 L470 90 L430 230 L380 210 L385 640 Q250 655 115 640 L120 210 L70 230 L30 90 Z" fill="url(#tv)"/>
+  <path d="M170 20 Q250 70 330 20 Q250 95 170 20Z" fill="#2c1456"/>
+  <image href="../../assets/logo-white.png" x="160" y="170" width="180" height="180"/>
+  <text x="250" y="420" text-anchor="middle" fill="#fff" font-family="Reem Kufi" font-size="22">نصمّم المستقبل بذكاء</text>
+</svg>
+<!-- Cap -->
+<svg class="o" style="left:560px;top:150px" width="300" height="170" viewBox="0 0 300 170">
+  <defs><radialGradient id="cp" cx=".4" cy=".3"><stop offset="0" stop-color="#2e2440"/><stop offset="1" stop-color="#0B0812"/></radialGradient></defs>
+  <path d="M40 120 Q40 20 150 15 Q260 20 260 120 Z" fill="url(#cp)"/>
+  <path d="M30 120 Q150 100 290 135 Q200 160 30 135 Z" fill="#05030a"/>
+  <image href="../../assets/symbol.png" x="120" y="50" width="60" height="50"/>
+</svg>
+<!-- Mug white -->
+<div class="sh" style="left:960px;top:830px;width:300px;height:40px"></div>
+<div class="o mug" style="left:990px;top:560px;width:240px;height:290px">
+  <div class="handle" style="left:200px;top:70px;width:80px;height:140px;border-width:22px;border-color:#e8e2f2"></div>
+  <div class="body" style="left:0;top:20px;width:220px;height:270px;background:#fbf9fe"><div class="cyl" style="position:absolute;inset:0;opacity:.55"></div>
+    <img src="../../assets/logo-primary.png" style="position:absolute;width:100px;left:60px;top:60px"></div>
+  <div class="rim" style="left:0;top:0;width:220px;height:40px;background:radial-gradient(#2a1748,#120a1f);border:6px solid #fbf9fe"></div>
+</div>
+<!-- Mug black -->
+<div class="sh" style="left:1230px;top:840px;width:280px;height:36px"></div>
+<div class="o mug" style="left:1260px;top:610px;width:220px;height:240px">
+  <div class="handle" style="left:175px;top:60px;width:70px;height:120px;border-width:20px;border-color:#1c1528"></div>
+  <div class="body" style="left:0;top:18px;width:190px;height:225px;background:#0B0812"><div class="cyl" style="position:absolute;inset:0;opacity:.7"></div>
+    <img src="../../assets/symbol.png" style="position:absolute;width:90px;left:50px;top:70px"></div>
+  <div class="rim" style="left:0;top:0;width:190px;height:36px;background:radial-gradient(#3b2a1d,#140c06);border:5px solid #1c1528"></div>
+</div>
+<!-- Notebook -->
+<div class="sh" style="left:1240px;top:520px;width:600px;height:60px"></div>
+<div class="o" style="left:1280px;top:150px;width:330px;height:420px;border-radius:6px 14px 14px 6px;background:linear-gradient(135deg,#1a1228,#0B0812);box-shadow:0 30px 40px -15px rgba(30,10,60,.6),inset 6px 0 0 #000;transform:rotate(-6deg)">
+  <div style="position:absolute;right:40px;top:0;width:12px;height:460px;background:linear-gradient(90deg,#6E43B5,#B48DEB,#6E43B5)"></div>
+  <img src="../../assets/logo-reversed.png" style="position:absolute;width:140px;left:80px;top:120px;opacity:.95">
+  <div class="sheen"></div></div>
+<!-- Pen + USB + badge -->
+<div class="o" style="left:1640px;top:200px;width:24px;height:340px;border-radius:12px;background:linear-gradient(90deg,#0B0812,#3a2f52,#0B0812);transform:rotate(8deg);box-shadow:10px 20px 20px rgba(30,10,60,.35)">
+  <div style="position:absolute;top:20px;left:5px;width:14px;height:70px;border-radius:4px;background:linear-gradient(90deg,#6E43B5,#C9AEF2,#6E43B5)"></div></div>
+<div class="o" style="left:1700px;top:300px;width:150px;height:220px;border-radius:14px;background:#fff;box-shadow:0 20px 30px -10px rgba(30,10,60,.45);transform:rotate(5deg);overflow:hidden">
+  <div style="height:70px;background:var(--grad)"></div><img src="../../assets/symbol.png" style="position:absolute;width:56px;left:47px;top:44px;background:#fff;border-radius:12px;padding:6px">
+  <div style="text-align:center;margin-top:44px;font-family:var(--en-display);font-size:12px">SARA ALQAHTANI</div><div style="text-align:center;font-size:7px;letter-spacing:.3em;color:#8A5BCD;font-weight:800;margin-top:4px">UI/UX DESIGNER</div>
+  <div data-qr="42" style="position:absolute;left:54px;bottom:14px"></div></div>
+<div class="lbl" style="left:110px;top:140px">APPAREL · الملابس</div><div class="lbl" style="left:1000px;top:520px">MUGS · الأكواب</div><div class="lbl" style="left:1290px;top:120px">OFFICE · الأدوات المكتبية</div>
+</div>
+<script src="../frame.js"></script></body></html>

@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
+<style>
+.board{background:#0E0A17}
+.wrap{position:absolute;left:72px;right:72px;top:110px;bottom:140px;display:grid;grid-template-columns:640px 1fr;gap:20px}
+.cs{background:#fff;border-radius:6px;position:relative;color:var(--ink);overflow:hidden}
+.cs .box{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:330px}
+.cs .box img{width:100%;display:block}
+.cs .zone{position:absolute;inset:-56px;border:1px dashed #8A5BCD;}
+.cs .x{position:absolute;width:56px;height:56px;background:rgba(138,91,205,.12);border:1px solid rgba(138,91,205,.4);display:grid;place-items:center;font-family:var(--en-display);color:#8A5BCD;font-size:22px}
+.cs .cap{position:absolute;left:32px;bottom:28px;right:32px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#4B2391}
+.cs .ttl{position:absolute;left:32px;top:28px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:#8A5BCD}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:20px}
+.t{position:relative;border-radius:6px;overflow:hidden;display:grid;place-items:center}
+.t img{max-width:60%;max-height:66%}
+.t .c{position:absolute;left:22px;bottom:18px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:700;opacity:.75}
+.t .ca{position:absolute;right:22px;bottom:16px;font-family:var(--ar);font-size:13px;opacity:.7}
+.w{background:#fff;color:var(--ink)} .k{background:#0B0812;border:1px solid #241a36} .v{background:var(--grad)}
+.n{background:#22094F} .p{background:linear-gradient(160deg,#2a1747,#0b0812)}
+.photo{background:radial-gradient(60% 80% at 70% 30%,#6c4aa8,transparent),linear-gradient(130deg,#24123f,#120b1d 60%,#3a1f66)}
+.photo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(108deg,transparent 0 60px,rgba(255,255,255,.04) 60px 61px)}
+.appicons{display:flex;gap:18px;align-items:flex-end}
+.ai{border-radius:28%;display:grid;place-items:center;box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
+.t .ai img{width:62%;max-width:none;max-height:none}
+.min{display:flex;gap:30px;align-items:flex-end;color:#4B2391}
+.min div{text-align:center;font-size:10px;letter-spacing:.2em;font-weight:700}
+</style></head><body>
+<div class="board" data-num="02" data-title="Logo Suite & Usage" data-ar="نسخ الشعار واستخداماته" data-kicker="Section 02 · Logo" data-arsub="الشعار" data-sub="Master logo preserved · unaltered">
+<div class="wrap">
+  <div class="cs">
+    <div class="ttl">Clear Space · Construction</div>
+    <div class="box"><div class="zone"></div><img src="../../assets/logo-primary.png">
+      <div class="x" style="left:-56px;top:-56px">V</div><div class="x" style="right:-56px;top:-56px">V</div>
+      <div class="x" style="left:-56px;bottom:-56px">V</div><div class="x" style="right:-56px;bottom:-56px">V</div></div>
+    <div class="cap"><span>Min. clear space = 1× “V” stem width</span><span>Min. size</span></div>
+    <div class="min" style="position:absolute;right:32px;bottom:64px">
+      <div><img src="../../assets/logo-primary.png" style="height:56px;display:block;margin:0 auto 8px">25 mm / 120 px</div>
+      <div><img src="../../assets/symbol.png" style="height:28px;display:block;margin:0 auto 8px">8 mm / 24 px</div>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="t w"><img src="../../assets/logo-primary.png"><span class="c">01 · Primary</span><span class="ca">الأساسي</span></div>
+    <div class="t k"><img src="../../assets/logo-reversed.png"><span class="c">02 · Reversed / Dark</span><span class="ca">على الداكن</span></div>
+    <div class="t v"><img src="../../assets/logo-white.png"><span class="c">03 · Mono White</span><span class="ca">أبيض أحادي</span></div>
+    <div class="t w" style="background:#F5F2FA"><img src="../../assets/logo-black.png"><span class="c">04 · Mono Black</span><span class="ca">أسود أحادي</span></div>
+    <div class="t photo"><img src="../../assets/logo-white.png" style="max-width:48%"><span class="c">05 · On Imagery</span><span class="ca">على الصور</span></div>
+    <div class="t n"><div class="appicons">
+        <div class="ai" style="width:124px;height:124px;background:#0B0812"><img src="../../assets/symbol.png"></div>
+        <div class="ai" style="width:92px;height:92px;background:#fff"><img src="../../assets/symbol.png"></div>
+        <div class="ai" style="width:66px;height:66px;background:var(--grad)"><img src="../../assets/symbol-white.png"></div>
+      </div><span class="c">06 · Monogram / App Icon</span><span class="ca">الرمز</span></div>
+  </div>
+</div>
+</div>
+<script src="../frame.js"></script></body></html>
