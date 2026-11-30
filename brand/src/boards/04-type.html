@@ -1,50 +1,35 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
 <style>
-.board{background:var(--pearl);color:var(--ink)}
-.board .hdr,.board .ftr{color:var(--ink)}
-.cols{position:absolute;left:72px;right:72px;top:110px;height:560px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:20px}
-.f{background:#fff;border-radius:6px;padding:30px;position:relative;overflow:hidden;display:flex;flex-direction:column}
-.f.dk{background:#0B0812;color:#fff}
-.f .role{font-size:10px;letter-spacing:.3em;text-transform:uppercase;font-weight:800;color:var(--violet)}
-.f .nm{font-size:24px;font-weight:700;margin:8px 0 2px}
-.f .w{font-size:12px;opacity:.55;letter-spacing:.04em}
-.f .glyph{font-size:190px;line-height:1.5;margin:0;padding:0 6px;background:var(--grad);-webkit-background-clip:text;color:transparent}
-.f .set{font-size:20px;line-height:1.5;opacity:.8;margin-top:auto;word-break:break-all}
-.f.r{direction:rtl;text-align:right}
-.scale{position:absolute;left:72px;right:72px;top:690px;height:230px;background:#0B0812;color:#fff;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
-.scale>div{padding:26px 34px;position:relative}
-.scale .row{display:flex;align-items:baseline;gap:20px;border-bottom:1px solid rgba(180,141,235,.15);padding:6px 0}
-.scale .lb{font-size:10px;letter-spacing:.25em;opacity:.5;width:130px;flex:none;font-weight:700}
-.scale .rtl .row{flex-direction:row-reverse}
+.half{position:absolute;top:120px;height:560px;width:872px;padding:40px;overflow:hidden}
+.nm{font-size:15px;font-family:var(--m);letter-spacing:.12em;text-transform:uppercase;color:#B48DEB}
+.big{line-height:1;margin-top:18px}
+.sc{position:absolute;left:80px;right:80px;top:700px;height:220px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sc>div{padding:26px 34px;display:flex;flex-direction:column;justify-content:space-between}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.lb{font-family:var(--m);font-size:11px;letter-spacing:.12em;opacity:.5;flex:none}
 </style></head><body>
-<div class="board light" data-num="04" data-title="Typography System" data-ar="نظام الخطوط" data-kicker="Section 04 · Type" data-arsub="الخطوط العربية والإنجليزية" data-sub="Bilingual · Google Fonts · OFL licensed">
-<div class="cols">
-  <div class="f dk"><div class="role">EN · Display</div><div class="nm" style="font-family:var(--en-display)">Cinzel</div><div class="w">Regular 400 · Medium 500 · SemiBold 600</div>
-    <div class="glyph" style="font-family:var(--en-display)">Vd</div>
-    <div class="set" style="font-family:var(--en-display);letter-spacing:.08em">ABCDEFGHIJKLM NOPQRSTUVWXYZ 0123456789</div></div>
-  <div class="f"><div class="role">EN · Text &amp; UI</div><div class="nm" style="font-family:var(--en)">Manrope</div><div class="w">Light 300 → ExtraBold 800</div>
-    <div class="glyph" style="font-family:var(--en);font-weight:300">Aa</div>
-    <div class="set" style="font-family:var(--en)">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk 0123456789 &amp; @ →</div></div>
-  <div class="f dk r"><div class="role">AR · Display · عناوين</div><div class="nm" style="font-family:var(--ar-display)">ريم كوفي · Reem Kufi</div><div class="w">400 · 500 · 600 · 700</div>
-    <div class="glyph" style="font-family:var(--ar-display);font-size:170px">فن</div>
-    <div class="set" style="font-family:var(--ar-display);word-break:normal">إبداع · ذكاء · مستقبل<br>فينترو للتصميم ٢٠٢٦</div></div>
-  <div class="f r"><div class="role">AR · Text &amp; UI · نصوص</div><div class="nm" style="font-family:var(--ar)">آي بي إم بلكس عربي</div><div class="w">IBM Plex Sans Arabic · 300 → 700</div>
-    <div class="glyph" style="font-family:var(--ar);font-weight:300;font-size:170px">أب</div>
-    <div class="set" style="font-family:var(--ar);word-break:normal">نصمم هويات بصرية ومواقع وتطبيقات مدعومة بالذكاء الاصطناعي.</div></div>
+<div class="board" data-num="04" data-title="Typography" data-ar="الخطوط">
+<div class="half" style="left:80px;background:#14101E">
+  <div style="display:flex;justify-content:space-between"><div><div class="nm">Display</div><div style="font-family:var(--d);font-size:30px;font-weight:400;margin-top:6px">Unbounded</div></div>
+  <div style="text-align:right"><div class="nm">Text</div><div style="font-family:var(--t);font-size:30px;font-weight:500;margin-top:6px">Geist <span style="font-family:var(--m);font-size:22px;opacity:.6">+ Geist Mono</span></div></div></div>
+  <div class="big" style="font-family:var(--d);font-weight:200;font-size:250px;letter-spacing:-.04em">Aa<span style="font-weight:500;color:#C9AEF2">g</span></div>
+  <div style="font-family:var(--d);font-weight:300;font-size:22px;line-height:1.5;opacity:.8;margin-top:18px">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</div>
 </div>
-<div class="scale">
-  <div>
-    <div class="row"><span class="lb">H1 · 72/80</span><span style="font-family:var(--en-display);font-size:44px">Beyond Design</span></div>
-    <div class="row"><span class="lb">H2 · 32/40</span><span style="font-family:var(--en);font-weight:700;font-size:28px">Intelligent creative studio</span></div>
-    <div class="row"><span class="lb">BODY · 16/26</span><span style="font-family:var(--en);font-size:16px;opacity:.75">We craft identities, campaigns and AI-powered digital products.</span></div>
-    <div class="row" style="border:0"><span class="lb">LABEL · 11 / +30</span><span style="font-size:11px;letter-spacing:.32em;font-weight:700;color:var(--lav)">VINTRO · AI STUDIO</span></div>
-  </div>
-  <div class="rtl" style="direction:rtl;font-family:var(--ar);background:linear-gradient(135deg,#22094F,#0B0812)">
-    <div class="row"><span style="font-family:var(--ar-display);font-size:44px;word-spacing:.15em">أبعد من التصميم</span><span class="lb" style="direction:ltr;text-align:left">H1 · 72/96</span></div>
-    <div class="row"><span style="font-weight:700;font-size:28px">استوديو إبداعي ذكي</span><span class="lb" style="direction:ltr;text-align:left">H2 · 32/48</span></div>
-    <div class="row"><span style="font-size:16px;opacity:.75">نبتكر الهويات والحملات والمنتجات الرقمية المدعومة بالذكاء الاصطناعي.</span><span class="lb" style="direction:ltr;text-align:left">BODY · 16/30</span></div>
-    <div class="row" style="border:0"><span style="font-size:13px;font-weight:600;color:var(--lav)">فينترو · استوديو الذكاء</span><span class="lb" style="direction:ltr;text-align:left">LABEL · 13</span></div>
-  </div>
+<div class="half" style="right:80px;background:#F5F2FA;color:#0B0812;direction:rtl">
+  <div style="display:flex;justify-content:space-between"><div><div class="nm" style="color:#8A5BCD;direction:ltr;text-align:right">Arabic display</div><div style="font-family:var(--ad);font-size:30px;font-weight:500;margin-top:6px">الإسكندرية <span style="font-family:var(--t);font-size:22px;opacity:.5">Alexandria</span></div></div>
+  <div style="text-align:left"><div class="nm" style="color:#8A5BCD;direction:ltr;text-align:left">Arabic text</div><div style="font-family:var(--at);font-size:30px;font-weight:500;margin-top:6px">ريدكس برو</div></div></div>
+  <div class="big" style="font-family:var(--ad);font-weight:200;font-size:150px;line-height:1.15;white-space:nowrap;margin:10px 0 40px">فن <span style="font-weight:600;color:#8A5BCD">ذكي</span></div>
+  <div style="font-family:var(--at);font-weight:300;font-size:24px;line-height:1.7;opacity:.8">نبتكر الهويات والحملات والمنتجات الرقمية المدعومة بالذكاء الاصطناعي. ٠١٢٣٤٥٦٧٨٩</div>
+</div>
+<div class="sc">
+  <div style="background:#14101E">
+    <div class="row"><span style="font-family:var(--d);font-weight:300;font-size:46px;letter-spacing:-.02em">Beyond design.</span><span class="lb">H1 Unbounded Light 72/76</span></div>
+    <div class="row"><span style="font-weight:500;font-size:24px">An intelligent creative studio</span><span class="lb">H2 Geist Medium 32/40</span></div>
+    <div class="row"><span style="font-size:16px;opacity:.7">We craft identities, campaigns and AI-powered digital products.</span><span class="lb">Body Geist 16/26</span></div></div>
+  <div style="background:#22094F;direction:rtl">
+    <div class="row"><span style="font-family:var(--ad);font-weight:300;font-size:46px">أبعد من التصميم.</span><span class="lb" style="direction:ltr">H1 Alexandria Light 72/96</span></div>
+    <div class="row"><span style="font-family:var(--at);font-weight:500;font-size:24px">استوديو إبداعي ذكي</span><span class="lb" style="direction:ltr">H2 Readex Pro 32/48</span></div>
+    <div class="row"><span style="font-family:var(--at);font-size:16px;opacity:.75">نبتكر الهويات والحملات والمنتجات الرقمية المدعومة بالذكاء الاصطناعي.</span><span class="lb" style="direction:ltr">Body Readex 16/30</span></div></div>
 </div>
 </div>
 <script src="../frame.js"></script></body></html>

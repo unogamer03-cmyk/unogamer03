@@ -1,72 +1,7 @@
-<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
-<style>
-.board{background:radial-gradient(70% 80% at 40% 40%,#2c1456,#0B0812 70%)}
-.lap{position:absolute;left:90px;top:150px;width:1080px}
-.lap .lid{width:1080px;height:680px;border-radius:26px 26px 8px 8px;background:#0a0810;padding:18px;box-shadow:0 0 0 2px #2b2340,0 70px 100px -40px rgba(0,0,0,.9)}
-.lap .base{position:relative;margin:0 -70px;height:26px;background:linear-gradient(180deg,#3a3150,#15111f);border-radius:0 0 30px 30px;box-shadow:0 40px 60px -20px rgba(0,0,0,.9)}
-.lap .base::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:170px;height:9px;border-radius:0 0 10px 10px;background:#0b0812}
-.scr{position:relative;width:100%;height:100%;border-radius:10px;overflow:hidden;background:#0B0812}
-.nav{position:absolute;top:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 36px;font-size:11px;letter-spacing:.14em;z-index:3}
-.nav .links{display:flex;gap:28px;opacity:.75}
-.nav .btn{padding:9px 16px;border-radius:30px;background:#fff;color:#0B0812;font-weight:800;font-size:10px}
-.hero{position:absolute;left:36px;top:130px;width:520px;z-index:3}
-.hero .k{font-size:10px;letter-spacing:.35em;color:var(--lav);font-weight:800}
-.hero h1{font-family:var(--en-display);font-weight:500;font-size:50px;line-height:1.08;margin:16px 0}
-.hero p{font-size:13px;line-height:1.7;opacity:.65;width:420px}
-.hero .bs{display:flex;gap:12px;margin-top:26px}
-.b1{padding:12px 20px;border-radius:30px;background:var(--grad);font-size:11px;font-weight:800;letter-spacing:.1em}
-.b2{padding:12px 20px;border-radius:30px;border:1px solid rgba(255,255,255,.3);font-size:11px;font-weight:700;letter-spacing:.1em}
-.orb{position:absolute;right:40px;top:80px;width:430px;height:430px}
-.svc{position:absolute;left:36px;right:36px;bottom:24px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;z-index:3}
-.svc div{border:1px solid rgba(180,141,235,.2);border-radius:12px;padding:14px;background:rgba(20,14,34,.7);backdrop-filter:blur(6px);font-size:11px;font-weight:700;display:flex;gap:10px;align-items:center}
-.ph{position:absolute;width:300px;height:630px;border-radius:48px;background:#05040a;padding:11px;box-shadow:0 0 0 2px #2a2238,0 0 0 5px #0f0c16,0 60px 90px -30px rgba(0,0,0,.95)}
-.ph .s{position:relative;width:100%;height:100%;border-radius:38px;overflow:hidden;background:#0B0812;direction:rtl;font-family:var(--ar)}
-.ph .isl{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:86px;height:25px;border-radius:20px;background:#000;z-index:5}
-.tab{position:absolute;left:14px;right:14px;bottom:14px;height:62px;border-radius:24px;background:rgba(30,22,48,.9);display:flex;justify-content:space-around;align-items:center;border:1px solid rgba(180,141,235,.18)}
-.card2{position:relative;border-radius:18px;padding:16px;margin:0 16px 12px;background:rgba(138,91,205,.12);border:1px solid rgba(180,141,235,.2)}
-</style></head><body>
-<div class="board" data-num="10" data-title="Website & App Interfaces" data-ar="الموقع الإلكتروني والتطبيقات" data-kicker="Section 10 · Digital" data-arsub="واجهات المستخدم" data-sub="Bilingual UI · Dark-first · 8pt grid">
-<div class="lap"><div class="lid"><div class="scr">
-  <div style="position:absolute;inset:0;background:radial-gradient(60% 80% at 75% 40%,rgba(138,91,205,.5),transparent 70%)"></div>
-  <div class="pat-grid" style="position:absolute;inset:0;-webkit-mask-image:radial-gradient(60% 70% at 75% 45%,#000,transparent)"></div>
-  <div class="nav"><img src="../../assets/logo-reversed.png" style="height:44px"><div class="links"><span>WORK</span><span>SERVICES</span><span>AI LAB</span><span>STUDIO</span><span>عربي</span></div><span class="btn">START A PROJECT</span></div>
-  <svg class="orb" viewBox="0 0 400 400"><defs><radialGradient id="o" cx=".35" cy=".3"><stop offset="0" stop-color="#E5D6FF"/><stop offset=".35" stop-color="#9B6BE3"/><stop offset=".8" stop-color="#2C0C61"/><stop offset="1" stop-color="#140629"/></radialGradient></defs>
-    <circle cx="200" cy="200" r="150" fill="url(#o)"/>
-    <g fill="none" stroke="#C9AEF2" stroke-opacity=".4"><ellipse cx="200" cy="200" rx="190" ry="60" transform="rotate(-18 200 200)"/><ellipse cx="200" cy="200" rx="175" ry="40" transform="rotate(30 200 200)"/></g>
-    <image href="../../assets/symbol-white.png" x="130" y="140" width="140" height="117" opacity=".95"/></svg>
-  <div class="hero"><div class="k">AI-POWERED CREATIVE STUDIO</div><h1>Designing the Future, <span class="foil">Intelligently.</span></h1>
-    <p>Brand identities, campaigns, websites, apps and AI software — crafted by designers, accelerated by intelligence.</p>
-    <div class="bs"><span class="b1">EXPLORE OUR WORK →</span><span class="b2">BOOK A CALL</span></div></div>
-  <div class="svc"><div><b data-icon="brand" data-size="26"></b>Branding</div><div><b data-icon="ads" data-size="26"></b>Advertising</div><div><b data-icon="web" data-size="26"></b>Web &amp; Apps</div><div><b data-icon="ai" data-size="26"></b>AI Software</div></div>
-</div></div><div class="base"></div></div>
-
-<!-- app phone 1: home (AR) -->
-<div class="ph" style="left:1240px;top:150px"><div class="s">
-  <div class="isl"></div>
-  <div style="position:absolute;inset:0 0 auto 0;height:300px;background:radial-gradient(90% 80% at 30% 0%,#8A5BCD,#22094F 70%,#0B0812)"></div>
-  <div style="position:relative;padding:66px 20px 0;display:flex;justify-content:space-between;align-items:center"><div><div style="font-size:11px;opacity:.7">مساء الخير</div><div style="font-family:var(--ar-display);font-size:22px">أهلاً، سارة</div></div><img src="../../assets/symbol-white.png" style="height:30px"></div>
-  <div class="card2" style="margin-top:26px;background:rgba(255,255,255,.1)"><div style="font-size:11px;opacity:.75">مشروعك الحالي</div><div style="font-weight:700;font-size:16px;margin:4px 0 12px">هوية نوفا البصرية</div>
-    <div style="height:6px;border-radius:6px;background:rgba(255,255,255,.15)"><div style="width:72%;height:100%;border-radius:6px;background:linear-gradient(270deg,#C9AEF2,#8A5BCD)"></div></div><div style="font-size:10px;opacity:.6;margin-top:8px">٧٢٪ مكتمل · التسليم ١٤ ديسمبر</div></div>
-  <div style="padding:6px 20px 8px;font-weight:700;font-size:13px">خدماتنا</div>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 16px">
-    <div class="card2" style="margin:0;text-align:center"><b data-icon="design" data-size="30"></b><div style="font-size:11px;margin-top:4px">تصميم</div></div>
-    <div class="card2" style="margin:0;text-align:center"><b data-icon="ai" data-size="30"></b><div style="font-size:11px;margin-top:4px">ذكاء اصطناعي</div></div>
-    <div class="card2" style="margin:0;text-align:center"><b data-icon="web" data-size="30"></b><div style="font-size:11px;margin-top:4px">مواقع</div></div>
-    <div class="card2" style="margin:0;text-align:center"><b data-icon="app" data-size="30"></b><div style="font-size:11px;margin-top:4px">تطبيقات</div></div></div>
-  <div class="tab"><b data-icon="layers" data-size="22"></b><b data-icon="sparkle" data-size="22"></b><b data-icon="brand" data-size="22"></b><b data-icon="strategy" data-size="22"></b></div>
-</div></div>
-<!-- app phone 2: AI assistant -->
-<div class="ph" style="left:1570px;top:230px;transform:scale(.92);transform-origin:top left"><div class="s" style="background:#F5F2FA;color:#0B0812">
-  <div class="isl"></div>
-  <div style="padding:64px 20px 10px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #e5ddf3"><div style="width:36px;height:36px;border-radius:12px;background:var(--grad);display:grid;place-items:center"><img src="../../assets/symbol-white.png" style="width:22px"></div><div><div style="font-weight:700;font-size:14px">مساعد فينترو الذكي</div><div style="font-size:10px;color:#8A5BCD">● متصل الآن</div></div></div>
-  <div style="padding:16px;display:flex;flex-direction:column;gap:10px;font-size:12px;line-height:1.7">
-    <div style="align-self:flex-start;background:#fff;border-radius:16px 16px 16px 4px;padding:10px 14px;box-shadow:0 4px 10px rgba(75,35,145,.08);max-width:80%">مرحباً! صف لي علامتك وسأقترح ثلاثة اتجاهات بصرية.</div>
-    <div style="align-self:flex-end;background:#0B0812;color:#fff;border-radius:16px 16px 4px 16px;padding:10px 14px;max-width:80%">مقهى مختص في جدة بطابع عصري فاخر</div>
-    <div style="align-self:flex-start;background:#fff;border-radius:16px;padding:10px;box-shadow:0 4px 10px rgba(75,35,145,.08);width:84%">
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px"><div style="height:58px;border-radius:10px;background:linear-gradient(135deg,#2C0C61,#8A5BCD)"></div><div style="height:58px;border-radius:10px;background:linear-gradient(135deg,#F2E8DC,#C49A6C)"></div><div style="height:58px;border-radius:10px;background:linear-gradient(135deg,#0B0812,#3a3150)"></div></div>
-      <div style="margin-top:8px">٣ اتجاهات جاهزة للمراجعة ✦</div></div>
-  </div>
-  <div style="position:absolute;left:14px;right:14px;bottom:18px;height:50px;border-radius:25px;background:#fff;border:1px solid #e5ddf3;display:flex;align-items:center;justify-content:space-between;padding:0 6px 0 16px;font-size:12px;color:#999">اكتب رسالتك…<span style="width:38px;height:38px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:#fff">↑</span></div>
-</div></div>
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head><body>
+<div class="board grain" data-num="10" data-title="Website and app" data-ar="الموقع والتطبيق">
+  <img class="full" src="../../renders/devices.png">
+  <div class="shade-t"></div><div class="shade-b"></div>
+  <div class="A" style="left:80px;bottom:120px;z-index:50;max-width:620px;font-size:16px;line-height:1.6;opacity:.75">Dark-first bilingual website and the Vintro client app, with an AI design assistant.</div>
 </div>
-<script src="../icons.js"></script><script src="../frame.js"></script></body></html>
+<script src="../frame.js"></script></body></html>

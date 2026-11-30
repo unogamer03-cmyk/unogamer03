@@ -1,60 +1,9 @@
-<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
-<style>
-.board{background:#07050c}
-.pane{position:absolute;top:110px;height:810px;border-radius:6px;overflow:hidden}
-.cap{position:absolute;left:24px;top:20px;font-size:11px;letter-spacing:.3em;font-weight:800;z-index:9;color:#C9AEF2}
-/* facade */
-.f-sky{position:absolute;inset:0;background:linear-gradient(180deg,#0d0820 0%,#2a1550 60%,#57307f 100%)}
-.bldg{position:absolute;left:60px;right:60px;top:130px;bottom:120px;background:linear-gradient(180deg,#16101f,#0B0812)}
-.band{position:absolute;left:0;right:0;top:0;height:170px;background:#0B0812;border-bottom:3px solid #8A5BCD;box-shadow:0 6px 40px rgba(138,91,205,.6)}
-.glass{position:absolute;left:30px;right:30px;top:200px;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.glass div{background:linear-gradient(180deg,rgba(255,226,180,.32),rgba(180,141,235,.18) 60%,rgba(20,10,35,.6));border:2px solid #1d1530;position:relative;overflow:hidden}
-.glass div::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.18) 40%,transparent 55%)}
-.door{background:linear-gradient(180deg,rgba(255,226,180,.55),rgba(180,141,235,.35))!important}
-.ground{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,#1a1129,#07050c)}
-.ground::before{content:"";position:absolute;left:10%;right:10%;top:0;height:60px;background:radial-gradient(closest-side,rgba(201,174,242,.45),transparent);filter:blur(10px)}
-/* interior */
-.i-wall{position:absolute;inset:0 0 30% 0;background:linear-gradient(180deg,#120c1d,#1d1430)}
-.i-wall::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 58px,rgba(0,0,0,.35) 58px 60px)}
-.i-floor{position:absolute;inset:70% 0 0 0;background:linear-gradient(180deg,#2a1f3a,#0d0915)}
-.i-floor::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(201,174,242,.25),transparent 60%)}
-.feature{position:absolute;left:50%;top:70px;transform:translateX(-50%);width:520px;height:390px;background:#0B0812;border:1px solid #3a2f52;box-shadow:0 0 80px rgba(138,91,205,.35)}
-.desk{position:absolute;left:50%;transform:translateX(-50%);top:470px;width:560px;height:150px;border-radius:10px 10px 0 0;background:linear-gradient(180deg,#F5F2FA,#d2c7e6);box-shadow:0 40px 50px -20px rgba(0,0,0,.8)}
-.desk::before{content:"";position:absolute;left:0;right:0;bottom:22px;height:4px;background:var(--grad);box-shadow:0 0 18px #B48DEB}
-.led{position:absolute;width:4px;background:linear-gradient(180deg,transparent,#C9AEF2,transparent);box-shadow:0 0 18px #B48DEB}
-.plant{position:absolute;width:70px;height:110px;border-radius:6px;background:linear-gradient(180deg,#e9e3f3,#bfb3d6)}
-.plant::before{content:"";position:absolute;left:-20px;top:-130px;width:110px;height:150px;border-radius:50% 50% 40% 40%;background:radial-gradient(circle at 40% 40%,#2f5a3e,#14301f)}
-.chair{position:absolute;width:190px;height:110px;border-radius:40px 40px 14px 14px;background:linear-gradient(180deg,#6E43B5,#3a1a78);box-shadow:0 30px 30px -14px rgba(0,0,0,.8)}
-.pendant{position:absolute;width:2px;background:#3a2f52}
-.pendant i{position:absolute;left:-30px;bottom:-18px;width:62px;height:20px;border-radius:30px 30px 4px 4px;background:#0B0812;border-bottom:3px solid #E9DCFF;box-shadow:0 20px 40px rgba(233,220,255,.5)}
-</style></head><body>
-<div class="board" data-num="13" data-title="Facade & Interior" data-ar="واجهة الشركة والديكور الداخلي" data-kicker="Section 13 · Environment" data-arsub="البيئة المكانية" data-sub="Backlit acrylic · brushed black ACP · violet LED">
-<!-- Facade -->
-<div class="pane" style="left:72px;width:878px"><div class="cap">FACADE · الواجهة</div>
-  <div class="f-sky"></div>
-  <div class="bldg"><div class="band">
-    <img src="../../assets/symbol.png" style="position:absolute;left:322px;top:36px;height:98px;filter:drop-shadow(0 0 20px rgba(201,174,242,.8)) drop-shadow(0 0 2px #fff)">
-    <div style="position:absolute;left:40px;top:44px;font-family:var(--en-display);font-size:40px;letter-spacing:.2em;color:#fff;text-shadow:0 0 18px rgba(201,174,242,.9)">VINTRO</div>
-    <div style="position:absolute;left:44px;top:100px;font-size:13px;letter-spacing:.75em;color:#C9AEF2;font-weight:600">DESIGNS</div>
-    <div style="position:absolute;right:36px;top:50px;font-family:var(--ar-display);font-size:38px;word-spacing:.2em;direction:rtl;color:#fff;text-shadow:0 0 18px rgba(201,174,242,.9)">فينترو للتصميم</div>
-  </div>
-  <div class="glass"><div></div><div></div><div class="door"></div><div></div><div></div></div></div>
-  <div class="ground"></div>
-  <div style="position:absolute;left:380px;top:420px;width:118px;height:180px;display:grid;place-items:center"><img src="../../assets/symbol-white.png" style="width:60px;opacity:.55"></div>
-</div>
-<!-- Interior -->
-<div class="pane" style="left:970px;width:878px"><div class="cap">RECEPTION · الاستقبال</div>
-  <div class="i-wall"></div><div class="i-floor"></div>
-  <div class="led" style="left:110px;top:40px;height:480px;transform:rotate(18deg)"></div><div class="led" style="left:140px;top:40px;height:480px;transform:rotate(18deg);opacity:.5"></div>
-  <div class="led" style="right:110px;top:40px;height:480px;transform:rotate(18deg)"></div>
-  <div class="feature"><div style="position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 45%,rgba(138,91,205,.45),transparent)"></div>
-    <img src="../../assets/logo-reversed.png" style="position:absolute;width:200px;left:160px;top:40px;filter:drop-shadow(0 0 24px rgba(201,174,242,.6))">
-    <div style="position:absolute;bottom:24px;width:100%;text-align:center;font-family:var(--ar-display);font-size:24px;color:#E9DCFF">نصمّم المستقبل بذكاء</div></div>
-  <div class="pendant" style="left:300px;top:0;height:40px"><i></i></div><div class="pendant" style="left:578px;top:0;height:40px"><i></i></div>
-  <div class="desk"><img src="../../assets/wordmark.png" style="position:absolute;width:200px;left:180px;top:40px"></div>
-  <div class="plant" style="left:70px;top:560px"></div>
-  <div class="chair" style="right:60px;top:600px"></div>
-  <div style="position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(180deg,transparent,rgba(7,5,12,.7))"></div>
-</div>
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head><body>
+<div class="board grain" data-num="13" data-title="Environment" data-ar="الواجهة والمساحة الداخلية">
+  <img class="A" src="../../renders/facade.png" style="left:0;top:0;width:956px;height:1080px;object-fit:cover;object-position:46% 50%">
+  <img class="A" src="../../renders/interior.png" style="left:964px;top:0;width:956px;height:1080px;object-fit:cover;object-position:50% 50%">
+  <div class="shade-t"></div><div class="shade-b"></div>
+  <div class="A cap" style="left:80px;top:110px;z-index:50;opacity:.8">Facade, backlit acrylic sign</div>
+  <div class="A cap" style="left:1004px;top:110px;z-index:50;opacity:.8">Reception, backlit logo wall</div>
 </div>
 <script src="../frame.js"></script></body></html>
