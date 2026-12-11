@@ -1,0 +1,73 @@
+<template>
+  <style>
+    @font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-arabic-200-normal.woff2') format('woff2');font-weight:200;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-latin-200-normal.woff2') format('woff2');font-weight:200;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-arabic-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-latin-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-arabic-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-latin-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro-arabic-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro-latin-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro-arabic-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';src:url('assets/fonts/unbounded-latin-200-normal.woff2') format('woff2');font-weight:200;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';src:url('assets/fonts/unbounded-latin-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';src:url('assets/fonts/unbounded-latin-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist';src:url('assets/fonts/geist-sans-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist';src:url('assets/fonts/geist-sans-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist Mono';src:url('assets/fonts/geist-mono-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #idea-sky { position: absolute; inset: 0;
+      background: linear-gradient(180deg, #F5F2FA 0%, #EDE4FA 45%, #D9C6F6 78%, #C9AEF2 100%); }
+    #idea-grain { position: absolute; inset: 0; opacity: .035; mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+    .idea-line { position: absolute; left: 0; right: 0; text-align: center; direction: rtl;
+      font-family: 'Alexandria', sans-serif; color: #0B0812; font-size: 92px; line-height: 1.15; }
+    .idea-line .w { display: inline-block; }
+    #idea-l1 { top: 330px; font-weight: 300; }
+    #idea-l2 { top: 450px; font-weight: 700; color: #4B2391; }
+    #idea-mark { position: absolute; left: 260px; top: 700px; width: 560px; height: 468px; }
+    #idea-sym { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #idea-guides { position: absolute; left: 0; top: 0; width: 560px; height: 468px; overflow: visible; }
+    #idea-guides .g { stroke-dasharray: 1; stroke-dashoffset: 1; fill: none; stroke: #8A5BCD; stroke-width: 2.2; vector-effect: non-scaling-stroke; }
+    #idea-guides .g.thin { stroke-width: 1.4; stroke: #B48DEB; }
+  </style>
+  <div id="root" data-composition-id="idea" data-width="1080" data-height="1920">
+    <div id="idea-sky"></div>
+    <div id="idea-grain"></div>
+    <div id="idea-l1" class="idea-line"><span class="w">كل</span> <span class="w">هوية</span> <span class="w">عظيمة</span></div>
+    <div id="idea-mark" data-layout-allow-overflow>
+      <img id="idea-sym" src="assets/img/symbol.png" alt="Vintro Designs symbol" />
+      <svg id="idea-guides" viewBox="0 0 2165 1809" preserveAspectRatio="none">
+        <line class="g" id="idea-g1" style="stroke-dashoffset:0.55" x1="64" y1="-178" x2="930" y2="1851" pathLength="1" />
+        <line class="g" id="idea-g2" x1="1790" y1="-150" x2="870" y2="1850" pathLength="1" />
+        <ellipse class="g" id="idea-g3" cx="1250" cy="1135" rx="910" ry="668" pathLength="1" />
+        <line class="g thin" id="idea-g4" x1="1165" y1="330" x2="1165" y2="1900" pathLength="1" />
+        <line class="g thin" id="idea-g5" x1="-260" y1="468" x2="2420" y2="468" pathLength="1" />
+        <line class="g thin" id="idea-g6" x1="-260" y1="1800" x2="2420" y2="1800" pathLength="1" />
+      </svg>
+    </div>
+    <div id="idea-l2" class="idea-line"><span class="w">تبدأ</span> <span class="w">بخط</span> <span class="w">واحد</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const g = ["#idea-g1", "#idea-g2", "#idea-g3", "#idea-g4", "#idea-g5", "#idea-g6"];
+      // frame 0: first line on screen, first guide already started (thumbnail)
+      tl.fromTo("#idea-g1", { strokeDashoffset: 0.55 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, 0);
+      g.slice(1).forEach((s, i) => {
+        tl.fromTo(s, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, 0.12 * (i + 1));
+      });
+      tl.fromTo("#idea-sym", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.7, ease: "power2.inOut" }, 1.4);
+      tl.to(g, { opacity: 0, duration: 0.3, ease: "power2.in", stagger: 0.03 }, 1.85);
+      // line 2 per word
+      tl.fromTo("#idea-l2 .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power2.out", stagger: 0.067 }, 0.9);
+      // lines leave
+      tl.to("#idea-l1 .w, #idea-l2 .w", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in", stagger: 0.03 }, 2.3);
+      // carry the mark to the icon slot (788, 580), 78 px wide
+      tl.fromTo("#idea-mark", { x: 0, y: 0, scale: 1 }, { x: 248, y: -354, scale: 0.1393, duration: 0.8, ease: "power3.inOut", transformOrigin: "50% 50%" }, 2.5);
+      tl.fromTo("#idea-mark", { filter: "blur(0px)" }, { filter: "blur(5px)", duration: 0.4, ease: "power2.in", yoyo: true, repeat: 1 }, 2.5);
+      window.__timelines["idea"] = tl;
+    })();
+  </script>
+</template>

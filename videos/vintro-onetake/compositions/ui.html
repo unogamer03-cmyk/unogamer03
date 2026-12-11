@@ -1,0 +1,126 @@
+<template>
+  <style>
+    @font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-arabic-200-normal.woff2') format('woff2');font-weight:200;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-latin-200-normal.woff2') format('woff2');font-weight:200;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-arabic-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-latin-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-arabic-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Alexandria';src:url('assets/fonts/alexandria-latin-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro-arabic-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro-latin-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro-arabic-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Readex Pro';src:url('assets/fonts/readex-pro-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';src:url('assets/fonts/unbounded-latin-200-normal.woff2') format('woff2');font-weight:200;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';src:url('assets/fonts/unbounded-latin-300-normal.woff2') format('woff2');font-weight:300;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';src:url('assets/fonts/unbounded-latin-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist';src:url('assets/fonts/geist-sans-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist';src:url('assets/fonts/geist-sans-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Geist Mono';src:url('assets/fonts/geist-mono-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #ui-card, #ui-s-head, #ui-s-pct, #ui-s-a, #ui-s-b, #ui-track, #ui-knob, #ui-p-text, #ui-n-title, #ui-n-time, #ui-n-body .w, #ui-l-ar .w, #ui-l-en { opacity: 0; }
+    #ui-art { position: absolute; left: -120px; top: 1010px; width: 1180px; height: 986px; opacity: .10; }
+    #ui-card { clip-path: inset(0px 0px 130px 608px round 28px); }
+    #ui-sky { position: absolute; inset: 0;
+      background: linear-gradient(180deg, #F5F2FA 0%, #EDE4FA 45%, #D9C6F6 78%, #C9AEF2 100%); }
+    #ui-wall { position: absolute; inset: 0;
+      background:
+        repeating-linear-gradient(108deg, transparent 0 46px, rgba(201,174,242,.10) 46px 47px),
+        radial-gradient(110% 55% at 15% 92%, rgba(201,174,242,.55) 0%, rgba(201,174,242,0) 60%),
+        linear-gradient(200deg, #22094F 0%, #4B2391 34%, #8A5BCD 70%, #C9AEF2 100%); }
+    #ui-card { position: absolute; left: 124px; top: 480px; width: 760px; height: 330px; border-radius: 44px;
+      background: rgba(255,255,255,.16); backdrop-filter: blur(28px) saturate(1.35);
+      box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.5), 0 30px 80px rgba(20,5,50,.35); }
+    .ui-ar { direction: rtl; font-family: 'Readex Pro', sans-serif; color: #fff; position: absolute; }
+    .ui-ar .w, .ui-line .w { display: inline-block; }
+    #ui-n-title { right: 174px; top: 40px; font-weight: 500; font-size: 32px; }
+    #ui-n-time { left: 44px; top: 44px; font-weight: 300; font-size: 28px; opacity: .75; }
+    #ui-n-body { right: 174px; top: 98px; font-weight: 300; font-size: 34px; }
+    #ui-s-head { right: 174px; top: 70px; font-weight: 500; font-size: 32px; }
+    #ui-s-pct { left: 44px; top: 74px; font-family: 'Geist Mono', monospace; font-weight: 500; font-size: 28px; color: #fff; position: absolute; opacity: .8; }
+    #ui-s-a { right: 60px; top: 184px; font-weight: 500; font-size: 30px; }
+    #ui-s-b { left: 60px; top: 184px; font-weight: 500; font-size: 30px; }
+    #ui-track { position: absolute; left: 60px; right: 60px; top: 254px; height: 10px; border-radius: 5px; background: rgba(255,255,255,.28); }
+    #ui-fill { position: absolute; right: 0; top: 0; bottom: 0; width: 100%; border-radius: 5px; background: #F5F2FA; transform-origin: 100% 50%; }
+    #ui-knob { position: absolute; left: 612px; top: 231px; width: 56px; height: 56px; border-radius: 28px; background: #fff;
+      box-shadow: 0 6px 18px rgba(20,5,50,.35); }
+    #ui-p-text { right: 174px; top: 56px; height: 90px; display: flex; flex-direction: row; align-items: flex-start; gap: 16px;
+      font-family: 'Alexandria', sans-serif; font-size: 46px; line-height: 90px; }
+    #ui-p-lead { font-weight: 300; }
+    #ui-p-win { height: 90px; overflow: hidden; }
+    #ui-p-roll { display: flex; flex-direction: column; font-weight: 700; white-space: nowrap; }
+    #ui-tile { position: absolute; left: 732px; top: 524px; width: 112px; height: 112px; }
+    #ui-tile-bg { position: absolute; inset: 0; border-radius: 28px; background: #0B0812;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 10px 26px rgba(20,5,50,.35); }
+    #ui-tile-sym { position: absolute; left: 17px; top: 23.4px; width: 78px; height: 65.2px; }
+    .ui-line { position: absolute; left: 0; right: 0; text-align: center; color: #fff; }
+    #ui-l-ar { top: 300px; left: 192px; right: 192px; white-space: nowrap; direction: rtl; font-family: 'Alexandria', sans-serif; font-weight: 300; font-size: 60px; line-height: 1.2; }
+    #ui-l-ar b { font-weight: 700; }
+    #ui-l-en { top: 396px; font-family: 'Geist', sans-serif; font-weight: 400; font-size: 30px; letter-spacing: .01em; opacity: .85; }
+  </style>
+  <div id="root" data-composition-id="ui" data-width="1080" data-height="1920">
+    <div id="ui-sky"></div>
+    <div id="ui-wall"><img id="ui-art" src="assets/img/symbol-white.png" alt="" data-layout-ignore /></div>
+    <div id="ui-l-ar" class="ui-line"><span class="w">حيث</span> <span class="w">يلتقي</span> <span class="w">الإبداع</span> <span class="w"><b>بالذكاء</b></span></div>
+    <div id="ui-l-en" class="ui-line">Where creativity meets intelligence</div>
+    <div id="ui-card" data-layout-allow-overflow data-layout-allow-overlap>
+      <div id="ui-n-title" class="ui-ar">فينترو للتصميم</div>
+      <div id="ui-n-time" class="ui-ar">الآن</div>
+      <div id="ui-n-body" class="ui-ar"><span class="w">لديك</span> <span class="w">فكرة؟</span> <span class="w">لنصنع</span> <span class="w">منها</span> <span class="w">هوية.</span></div>
+      <div id="ui-s-head" class="ui-ar">اضبط المزيج</div>
+      <div id="ui-s-pct">50 / 50</div>
+      <div id="ui-s-a" class="ui-ar">الإبداع</div>
+      <div id="ui-s-b" class="ui-ar">الذكاء</div>
+      <div id="ui-track"><div id="ui-fill"></div></div>
+      <div id="ui-knob"></div>
+      <div id="ui-p-text" class="ui-ar">
+        <span id="ui-p-lead">نبتكر</span>
+        <span id="ui-p-win"><span id="ui-p-roll"><span>الحملات</span><span>المنتجات الرقمية</span><span>الهويات</span></span></span>
+      </div>
+    </div>
+    <div id="ui-tile" data-layout-allow-overflow>
+      <div id="ui-tile-bg"></div>
+      <img id="ui-tile-sym" src="assets/img/symbol.png" alt="" />
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const CLIP_ICON = "inset(0px 0px 130px 608px round 28px)";
+      const CLIP_NOTE = "inset(0px 0px 130px 0px round 44px)";
+      const CLIP_FULL = "inset(0px 0px 0px 0px round 44px)";
+      const CLIP_PILL = "inset(25px 0px 155px 0px round 75px)";
+      // initial states
+      // seam: bare symbol, tile ground arrives under it
+      tl.fromTo("#ui-tile-bg", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out" }, 0.0);
+      // colour flood from the mark
+      tl.fromTo("#ui-wall", { clipPath: "circle(0% at 788px 580px)" }, { clipPath: "circle(160% at 788px 580px)", duration: 0.6, ease: "power2.inOut" }, 0.05);
+      // wallpaper motif drifts very slowly (background stage, 3–5 px/s)
+      tl.fromTo("#ui-art", { x: 0, y: 0 }, { x: -28, y: -14, duration: 8.2, ease: "none" }, 0);
+      // card grows out of the icon (morph)
+            tl.fromTo("#ui-card", { opacity: 1, clipPath: CLIP_ICON, filter: "blur(10px)" }, { opacity: 1, clipPath: CLIP_NOTE, filter: "blur(0px)", duration: 0.45, ease: "power3.out", immediateRender: false }, 0.35);
+      tl.fromTo("#ui-n-title, #ui-n-time", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out" }, 0.7);
+      tl.fromTo("#ui-n-body .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power2.out", stagger: 0.067 }, 0.85);
+      // notification -> slider
+      tl.to("#ui-n-title, #ui-n-time, #ui-n-body .w", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in" }, 3.0);
+      tl.to("#ui-card", { clipPath: CLIP_FULL, duration: 0.4, ease: "power3.out" }, 3.05);
+      tl.fromTo("#ui-s-head, #ui-s-pct, #ui-s-a, #ui-s-b, #ui-track, #ui-knob", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: 0.04 }, 3.3);
+      tl.fromTo("#ui-knob", { x: 0 }, { x: -292, duration: 0.7, ease: "expo.out" }, 3.6);
+      tl.fromTo("#ui-fill", { scaleX: 0.06 }, { scaleX: 0.5, duration: 0.7, ease: "expo.out" }, 3.6);
+      // the line
+      tl.fromTo("#ui-l-ar .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power2.out", stagger: 0.067 }, 4.25);
+      tl.fromTo("#ui-l-en", { opacity: 0, filter: "blur(8px)" }, { opacity: 0.85, filter: "blur(0px)", duration: 0.18, ease: "power2.out" }, 4.6);
+      // slider -> pill
+      tl.to("#ui-s-head, #ui-s-pct, #ui-s-a, #ui-s-b, #ui-track, #ui-knob", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in" }, 5.95);
+      tl.to("#ui-l-ar .w, #ui-l-en", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in", stagger: 0.03 }, 5.95);
+      tl.to("#ui-card", { clipPath: CLIP_PILL, duration: 0.4, ease: "power3.out" }, 6.0);
+      tl.fromTo("#ui-p-text", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out" }, 6.15);
+      // slot roll: الحملات -> المنتجات الرقمية -> الهويات
+      tl.fromTo("#ui-p-roll", { y: 0 }, { y: -90, duration: 0.14, ease: "power2.inOut" }, 6.5);
+      tl.to("#ui-p-roll", { y: -180, duration: 0.16, ease: "power2.inOut" }, 6.8);
+      // zoom through the tile into the first world
+      tl.to("#ui-card", { opacity: 0, duration: 0.22, ease: "power2.in" }, 7.75);
+      tl.fromTo("#ui-tile", { x: 0, scale: 1 }, { x: -248, scale: 20, duration: 0.42, ease: "power3.in", transformOrigin: "50% 50%" }, 7.75);
+      window.__timelines["ui"] = tl;
+    })();
+  </script>
+</template>
